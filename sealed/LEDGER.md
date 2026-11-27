@@ -9,3 +9,4 @@ SHA-256 hashes of private, dated notes of ideas I have communicated. Each note i
 | S-2026-1b | 2026-11-14 | `4825459714d7de32b16913e6cd03461ca6771f06b02c7e18f0555a823e06eab2` | [S-2026-1b.sha256.ots](S-2026-1b.sha256.ots) |
 | S-2026-3 | 2026-11-15 | `58416770662e5b58d898e63be01e09b97e502be5dc4794a508dead982fa4fa55` | [S-2026-3.sha256.ots](S-2026-3.sha256.ots) |
 | S-2026-7 | 2026-11-27 | `a11d665deaa9f36b1de7093934583ae1bb4972601320780b2df1fe28b4b300d2` | [S-2026-7.sha256.ots](S-2026-7.sha256.ots) |
+| S-2026-7b | 2026-11-27 | `e3f8782ad5d2807febf0d7f030d51959fe926eca26ac566d4cb765049319b1c8` | [S-2026-7b.sha256.ots](S-2026-7b.sha256.ots) |
