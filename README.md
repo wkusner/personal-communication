@@ -1,18 +1,21 @@
 # Personal communication
 
-Wöden Kusner · Lawrence University
+*Mathematical communications of Wöden Kusner (Lawrence University), recorded so they can be cited.*
 
-Mathematical contributions credited to me in other authors' work as personal communications or acknowledgments. Each entry gives the source and the statement or credit line as published.
+Volume 1 (2026) · [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109) · CC BY 4.0 · Web: <https://wkusner.github.io/communications/>
 
-Notes (N-YYYY-N) and technical reports (TR-YYYY-N) are self-contained write-ups deposited here so that they can be cited; each comes with its TeX source.
+**Contents.** I. Credits (`PC-YYYY-N`) · II. Notes and reports (`N-YYYY-N`, `TR-YYYY-N`) · III. Sealed (`S-YYYY-N`) · Editorial note
 
-**Cite as:** W. Kusner, *Personal communication*, PC-YYYY-N, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
-
-**Notes and reports:** W. Kusner, *Title*, note N-YYYY-N (or technical report TR-YYYY-N) in *Personal communication*, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
-
-**Sealed.** [`sealed/LEDGER.md`](sealed/LEDGER.md) lists SHA-256 hashes of private, dated notes, revealed if and when the idea appears in print.
+**Cite as.**
+- A credit: W. Kusner, *Personal communication*, PC-YYYY-N, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+- A note or report: W. Kusner, *Title*, note N-YYYY-N (or technical report TR-YYYY-N) in *Personal communication*, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+- A sealed note, by its hash: W. Kusner, *Personal communication*, S-YYYY-N, sealed YYYY-MM-DD, SHA-256 `<the 64 hex digits from the ledger>`. Example: S-2026-7, sealed 2026-11-27, SHA-256 `a11d665deaa9f36b1de7093934583ae1bb4972601320780b2df1fe28b4b300d2`.
 
 ---
+
+## I. Credits
+
+Mathematical contributions credited to me in other authors' work as personal communications or acknowledgments. Each entry gives the source and the statement or credit line as published.
 
 ### PC-2015-1
 
@@ -34,7 +37,9 @@ Notes (N-YYYY-N) and technical reports (TR-YYYY-N) are self-contained write-ups 
 
 ---
 
-## Notes and reports
+## II. Notes and reports
+
+Notes (N-YYYY-N) and technical reports (TR-YYYY-N) are self-contained write-ups deposited here so that they can be cited; each comes with its TeX source.
 
 ### N-2026-1
 
@@ -59,5 +64,15 @@ Notes (N-YYYY-N) and technical reports (TR-YYYY-N) are self-contained write-ups 
 **Use of AI.** Derivations, computations and text drafted by the AI system Claude (Anthropic) at the author's direction. Unrefereed; the proofs were checked by separate AI instances acting as referees.
 
 ---
+
+## III. Sealed
+
+[`sealed/LEDGER.md`](sealed/LEDGER.md) lists SHA-256 hashes of private, dated notes, each with an OpenTimestamps proof. A sealed note is cited by its hash. It is revealed unchanged if and when its idea appears in print, and anyone can then check it: `shasum -a 256 S-YYYY-N.md` must match the ledger, and `ots verify S-YYYY-N.sha256.ots` confirms the date.
+
+---
+
+## Editorial note
+
+A self-published record, not a refereed journal. Each release of this repository is an issue with its own version DOI under the concept DOI above. Notes and reports say how AI was used and whether anything was refereed. Corrections are issued as new entries, never by editing an old one. How entries are made: [PUBLISHING.md](PUBLISHING.md).
 
 *CC BY 4.0*
