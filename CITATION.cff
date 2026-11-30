@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you cite an entry, please give its identifier (e.g. PC-2020-1) and this record's DOI."
+message: "If you cite an entry, note or report, please give its identifier (e.g. PC-2020-1, N-2026-1, TR-2026-1) and this record's DOI."
 type: dataset
 title: "Personal communication"
-abstract: "Mathematical observations by Wöden Kusner that appear in others' work as personal communications or acknowledgments, recorded with dates and sources so they can be cited directly."
+abstract: "Mathematical observations by Wöden Kusner that appear in others' work as personal communications or acknowledgments, recorded with dates and sources so they can be cited directly; also the author's notes (N-YYYY-N) and technical reports (TR-YYYY-N)."
 authors:
   - family-names: Kusner
     given-names: "Wöden"
     affiliation: Lawrence University
-version: "1.0.0"
-date-released: "2026-11-12"
+version: "1.1.0"
+date-released: "2026-11-30"
 license: CC-BY-4.0
 url: "https://wkusner.github.io/communications/"
 doi: "10.5281/zenodo.24173109"
@@ -16,3 +16,5 @@ keywords:
   - personal communication
   - free boundary minimal surfaces
   - plank problem
+  - critical catenoid
+  - Steklov eigenvalue
