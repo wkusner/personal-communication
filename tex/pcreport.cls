@@ -16,6 +16,7 @@
 %%   \reportdate{30 November 2026}   \reportdoi{10.5281/zenodo.24173109}
 %%   \reportseal{S-2026-9}{<64 hex digits or "to be sealed">}   (optional: a sealed full version)
 %%   \reportstatus{...}      (optional: one line on refereeing and corrections)
+%%   \reportsealtext{...}    (optional: the Sealed line in full, for a report citing several seals)
 %%   \sealed  or \sealed[S-2026-9]   prints [sealed] or [sealed S-2026-9] in a typewriter face:
 %%            marks a statement whose argument is not published, only sealed by its hash.
 %%   \level{3}   prints the verification level in small capitals (0 numerical, 1 high precision,
@@ -41,7 +42,7 @@
 %% ---------------------------------------------------------------- metadata
 \def\pc@id{}\def\pc@kind{Technical report}\def\pc@area{}
 \def\pc@date{\today}\def\pc@doi{10.5281/zenodo.24173109}
-\def\pc@sealid{}\def\pc@sealhash{}\def\pc@status{}
+\def\pc@sealid{}\def\pc@sealhash{}\def\pc@sealtext{}\def\pc@status{}
 \newcommand\reportid[1]{\gdef\pc@id{#1}}
 \newcommand\reportkind[1]{\gdef\pc@kind{#1}}
 \newcommand\reportarea[1]{\gdef\pc@area{#1}}
@@ -49,9 +50,9 @@
 \newcommand\reportdoi[1]{\gdef\pc@doi{#1}}
 \newcommand\reportseal[2]{\gdef\pc@sealid{#1}\gdef\pc@sealhash{#2}}
 \newcommand\reportstatus[1]{\gdef\pc@status{#1}}
+\newcommand\reportsealtext[1]{\gdef\pc@sealtext{#1}}
 \newcommand\signaturename{W\"oden Kusner}
 \newcommand\signatureaffil{Lawrence University, Appleton, Wisconsin}
-\newcommand\signatureemail{wkusner@gmail.com}
 
 \newcommand\sealed[1][]{\texttt{[sealed\if\relax\detokenize{#1}\relax\else\ #1\fi]}}
 \newcommand\level[1]{\textup{\textsc{level~#1}}}
@@ -110,6 +111,7 @@
   \pc@item{Cite as}{\signaturename, \emph{\@title}, \MakeLowercase{\pc@kind}%
     \ifx\pc@id\@empty\else\ \pc@id\fi\ in \emph{personal communication}, Zenodo (\pc@year),
     \href{https://doi.org/\pc@doi}{doi:\pc@doi}.}%
+  \ifx\pc@sealtext\@empty\else\pc@item{Sealed}{\pc@sealtext}\fi
   \ifx\pc@sealid\@empty\else
     \pc@item{Sealed}{The full version is sealed as \pc@sealid{} in the ledger of \emph{personal communication}
       \ifx\pc@sealhash\@empty(SHA-256 to follow)\else(SHA-256 {\footnotesize\ttfamily\pc@sealhash})\fi,
@@ -137,8 +139,7 @@
 %% ---------------------------------------------------------------- the signature
 \AtEndDocument{\par\vspace{1.6\baselineskip}%
   {\raggedleft\normalsize\signaturename\\
-   {\small\signatureaffil}\\
-   {\small\ttfamily\signatureemail}\par}}
+   {\small\signatureaffil}\par}}
 
 %% ---------------------------------------------------------------- bibliography
 \renewcommand\bibliofont{\footnotesize}

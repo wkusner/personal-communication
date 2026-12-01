@@ -1,0 +1,30 @@
+{
+  "title": "Explicit free boundary minimal strips and annuli in the unit ball: a catalogue (TR-2026-1)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Technical report TR-2026-1 in personal communication. A table of free boundary minimal strips and annuli in the unit ball of ℝ³ given by a Hill equation f″ = Tf with explicit potential, and of related surfaces with planar ends: potentials, Weierstrass data, parameters, closing conditions, relations to the critical catenoid, to the families of Fernández–Hauswirth–Mira and Kapouleas–McGrath and to the outer band (annuli for every rational rotation number above a bound, proved in Appendix A), and the status and verification level of each statement. The families are defined once, in Section 1; statements are about the members listed. Rows: catenoid covers; one bifurcation diagram with two genus-one branches and their far ends; pole branches; exterior duals; exact multi-soliton strips; two-gap strips and annuli in theta-function form. Propositions: ν is irrational; the potential is a congruence invariant. Theorem: every immersed free boundary minimal annulus in 𝔹³ is of finite type; its potential is an algebro-geometric (finite-gap) potential, the Lenard gradients of the KdV hierarchy satisfy the linearised free boundary condition, and the spectral curve is real when nonsingular.",
+  "creators": [
+    {
+      "name": "Kusner, Wöden",
+      "affiliation": "Lawrence University",
+      "orcid": "0000-0003-4973-6580"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "free boundary minimal surfaces",
+    "critical catenoid",
+    "spherical curvature lines",
+    "Lamé equation",
+    "finite-gap potentials",
+    "minimal annuli"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24173109",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Sealed records: S-2026-10 to S-2026-14 (to be sealed; SHA-256 in the ledger of personal communication once sealed)."
+}
