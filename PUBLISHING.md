@@ -1,6 +1,6 @@
 # Publishing
 
-How entries get into *Personal Communications*, and what stays out.
+How entries get into *personal communication*, and what stays out.
 
 ## What is public, what is not
 

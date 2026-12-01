@@ -1,4 +1,4 @@
-# Personal Communications
+# personal communication
 
 *Mathematical communications of Wöden Kusner (Lawrence University), recorded so they can be cited.*
 
@@ -7,9 +7,9 @@ Volume 1 (2026) · [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.
 **Contents.** I. Credits (`PC-YYYY-N`) · II. Notes and reports (`N-YYYY-N`, `TR-YYYY-N`) · III. Sealed (`S-YYYY-N`) · Editorial note
 
 **Cite as.**
-- A credit: W. Kusner, *Personal Communications*, PC-YYYY-N, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
-- A note or report: W. Kusner, *Title*, note N-YYYY-N (or technical report TR-YYYY-N) in *Personal Communications*, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
-- A sealed note, by its hash: W. Kusner, *Personal Communications*, S-YYYY-N, sealed YYYY-MM-DD, SHA-256 `<the 64 hex digits from the ledger>`. Example: S-2026-7, sealed 2026-11-27, SHA-256 `a11d665deaa9f36b1de7093934583ae1bb4972601320780b2df1fe28b4b300d2`.
+- A credit: W. Kusner, *personal communication*, PC-YYYY-N, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+- A note or report: W. Kusner, *Title*, note N-YYYY-N (or technical report TR-YYYY-N) in *personal communication*, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+- A sealed note, by its hash: W. Kusner, *personal communication*, S-YYYY-N, sealed YYYY-MM-DD, SHA-256 `<the 64 hex digits from the ledger>`. Example: S-2026-7, sealed 2026-11-27, SHA-256 `a11d665deaa9f36b1de7093934583ae1bb4972601320780b2df1fe28b4b300d2`.
 
 ---
 
@@ -51,7 +51,7 @@ Every note and report is hashed (`SHA256SUMS` in its folder) and timestamped wit
 
 **Use of AI.** Text drafted with the AI system Claude (Anthropic) from the author's notes, at the author's direction. Unrefereed.
 
-**Cite as.** W. Kusner, *The critical catenoid and its torque body: classically to Fraser–Schoen*, note N-2026-1 in *Personal Communications*, Zenodo (2026), [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+**Cite as.** W. Kusner, *The critical catenoid and its torque body: classically to Fraser–Schoen*, note N-2026-1 in *personal communication*, Zenodo (2026), [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
 
 ---
 
@@ -61,7 +61,7 @@ Every note and report is hashed (`SHA256SUMS` in its folder) and timestamped wit
 
 **Abstract.** A table of free boundary minimal strips and annuli in the unit ball of ℝ³ given by a Hill equation f″ = Tf with explicit potential, and of related surfaces with planar ends: potentials, Weierstrass data, parameters, closing conditions, relations to the critical catenoid, to the families of Fernández–Hauswirth–Mira and Kapouleas–McGrath and to the outer-band family, and status of each statement. Rows: catenoid covers; one bifurcation diagram with two genus-one branches and their far ends; pole branches; exterior duals; exact multi-soliton strips; two-gap strips and annuli in theta-function form. Propositions: ν is irrational; the potential is a congruence invariant.
 
-**Cite as.** W. Kusner, *Explicit free boundary minimal strips and annuli in the unit ball: a catalogue*, technical report TR-2026-1 in *Personal Communications*, Zenodo (2026), [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+**Cite as.** W. Kusner, *Explicit free boundary minimal strips and annuli in the unit ball: a catalogue*, technical report TR-2026-1 in *personal communication*, Zenodo (2026), [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
 
 **Use of AI.** Derivations, computations and text drafted by the AI system Claude (Anthropic) at the author's direction. Unrefereed; the proofs were checked by separate AI instances acting as referees.
 

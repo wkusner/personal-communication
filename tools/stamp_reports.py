@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hash and timestamp the published notes and technical reports (N-, TR-) of Personal Communications.
+"""Hash and timestamp the published notes and technical reports (N-, TR-) of personal communication.
 
 For every entry folder (notes/N-*, reports/TR-*) this script:
 
