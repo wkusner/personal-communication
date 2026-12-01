@@ -1,6 +1,6 @@
 # Publishing
 
-How entries get into *Personal communication*, and what stays out.
+How entries get into *Personal Communications*, and what stays out.
 
 ## What is public, what is not
 
@@ -32,10 +32,24 @@ The year is the year the entry is made. IDs are never reused.
 - A note or report may also be deposited elsewhere (for example on Hexagon, hexagonmath.org); its entry here then links the deposit.
 - A report may get a Zenodo record of its own (deposited by hand, so the DOI can be reserved and printed on the PDF), `isPartOf` the journal. (Claude, proposal; not yet used.)
 
+## Hashes and timestamps of notes and reports
+
+Every note and report is hashed and timestamped when it goes up, so its text is fixed and dated independently of
+GitHub and Zenodo. In marple's Terminal:
+
+```
+cd ~/Documents/GitHub/personal-communication && python3 tools/stamp_reports.py
+```
+
+This writes `SHA256SUMS` (the SHA-256 of every file) in each new entry folder, stamps it with OpenTimestamps
+(`SHA256SUMS.ots`) and lists the entry in [HASHES.md](HASHES.md). A few hours later, `python3 tools/stamp_reports.py --upgrade`
+upgrades the proofs to Bitcoin attestations. A hashed entry is frozen: a correction is a new version or a new ID.
+`--check` verifies everything without changing anything.
+
 ## Release checklist
 
 1. No placeholders remain: `grep -rn "placeholder" README.md reports/ notes/`.
-2. Every seal an entry cites is in the ledger, with its `.sha256` and `.ots` files.
+2. Every seal an entry cites is in the ledger, with its `.sha256` and `.ots` files; every note and report is in HASHES.md with its `SHA256SUMS.ots` (run `tools/stamp_reports.py`).
 3. The website mirror (`/communications/` and the Atlas) matches this README; on the website, `_scripts/ledger_import.py` refreshes the sealed table.
 4. Push, then check the web pages.
 5. Cut the GitHub release; check that Zenodo archived it.

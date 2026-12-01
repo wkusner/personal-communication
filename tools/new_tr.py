@@ -32,7 +32,7 @@ meta = {
     "title": f"{a.title} ({tid})",
     "upload_type": "publication",
     "publication_type": "report",
-    "description": f"Technical report {tid} in Personal communication. Statement and sketch; "
+    "description": f"Technical report {tid} in Personal Communications. Statement and sketch; "
                    "the full argument is sealed (SHA-256 in the journal ledger).",
     "creators": [{"name": "Kusner, Wöden", "affiliation": "Lawrence University",
                   "orcid": "0000-0003-4973-6580"}],
