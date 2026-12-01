@@ -1,6 +1,6 @@
 {
   "title": "personal communication",
-  "description": "Mathematical observations by Wöden Kusner that appear in others' work as personal communications or acknowledgments, recorded with dates and sources so they can be cited directly. Each entry has a fixed identifier (e.g. PC-2020-1). The collection also holds the author's notes (N-YYYY-N) and technical reports (TR-YYYY-N), with TeX sources and code: N-2026-1, The critical catenoid and its torque body: classically to Fraser–Schoen; TR-2026-1, Explicit free boundary minimal strips and annuli in the unit ball: a catalogue.",
+  "description": "A citable record of contributions to the generation and dissemination of mathematical knowledge outside the usual papers: ideas and results credited in other authors' work as personal communications or acknowledgments, notes and technical reports, the data behind them, and sealed notes dated by their hash. Each entry has a fixed identifier: credits PC-YYYY-N, notes N-YYYY-N, technical reports TR-YYYY-N (with TeX sources and code), sealed notes S-YYYY-N (by SHA-256 hash, dated by OpenTimestamps).",
   "creators": [
     {
       "name": "Kusner, Wöden",

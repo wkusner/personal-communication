@@ -1,6 +1,8 @@
 # personal communication
 
-*Mathematical communications of Wöden Kusner (Lawrence University), recorded so they can be cited.*
+*A citable record of contributions to the generation and dissemination of mathematical knowledge outside the usual papers: ideas and results credited in other authors' work as personal communications or acknowledgments, notes and technical reports, the data behind them, and sealed notes dated by their hash.*
+
+Wöden Kusner · Lawrence University
 
 Volume 1 (2026) · [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109) · CC BY 4.0 · Web: <https://wkusner.github.io/communications/>
 
@@ -15,7 +17,7 @@ Volume 1 (2026) · [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.
 
 ## I. Credits
 
-Mathematical contributions credited to me in other authors' work as personal communications or acknowledgments. Each entry gives the source and the statement or credit line as published.
+Contributions credited in other authors' work, as personal communications or acknowledgments. Each entry gives the source and the statement or credit line as published.
 
 ### PC-2015-1
 

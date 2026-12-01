@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you cite an entry, note or report, please give its identifier (e.g. PC-2020-1, N-2026-1, TR-2026-1) and this record's DOI."
 type: dataset
 title: "personal communication"
-abstract: "Mathematical observations by Wöden Kusner that appear in others' work as personal communications or acknowledgments, recorded with dates and sources so they can be cited directly; also the author's notes (N-YYYY-N) and technical reports (TR-YYYY-N)."
+abstract: "A citable record of contributions to the generation and dissemination of mathematical knowledge outside the usual papers: ideas and results credited in other authors' work as personal communications or acknowledgments, notes and technical reports, the data behind them, and sealed notes dated by their hash."
 authors:
   - family-names: Kusner
     given-names: "Wöden"
