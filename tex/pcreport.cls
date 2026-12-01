@@ -9,7 +9,7 @@
 %%   * later pages carry only a small running line with the identifier and short title;
 %%   * the author's name and affiliation close the report, as at the end of a letter.
 %% Documents written for amsart compile unchanged after \documentclass{pcreport}; the
-%% \report... commands below add the journal's metadata.
+%% \report... commands below add the report's identifiers.
 %%
 %% Commands
 %%   \reportid{TR-2026-3}   \reportkind{Technical report}   \reportarea{...}
@@ -111,7 +111,7 @@
     \ifx\pc@id\@empty\else\ \pc@id\fi\ in \emph{personal communication}, Zenodo (\pc@year),
     \href{https://doi.org/\pc@doi}{doi:\pc@doi}.}%
   \ifx\pc@sealid\@empty\else
-    \pc@item{Sealed}{The full version is sealed as \pc@sealid{} in the journal's ledger
+    \pc@item{Sealed}{The full version is sealed as \pc@sealid{} in the ledger of \emph{personal communication}
       \ifx\pc@sealhash\@empty(SHA-256 to follow)\else(SHA-256 {\footnotesize\ttfamily\pc@sealhash})\fi,
       dated by an OpenTimestamps proof. Statements marked \sealed{} have their full arguments there.}\fi
   \ifx\@subjclass\@empty\else\pc@item{MSC 2020}{\@subjclass}\fi

@@ -4,9 +4,9 @@
 
 Wöden Kusner · Lawrence University
 
-Volume 1 (2026) · [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109) · CC BY 4.0 · Web: <https://wkusner.github.io/communications/>
+2026 · [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109) · CC BY 4.0 · Web: <https://wkusner.github.io/communications/>
 
-**Contents.** I. Credits (`PC-YYYY-N`) · II. Notes and reports (`N-YYYY-N`, `TR-YYYY-N`) · III. Sealed (`S-YYYY-N`) · Editorial note
+**Contents.** I. Credits (`PC-YYYY-N`) · II. Notes and reports (`N-YYYY-N`, `TR-YYYY-N`) · III. Sealed (`S-YYYY-N`) · About this record
 
 **Cite as.**
 - A credit: W. Kusner, *personal communication*, PC-YYYY-N, Zenodo, [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
@@ -99,8 +99,8 @@ Every note and report is hashed (`SHA256SUMS` in its folder) and timestamped wit
 
 ---
 
-## Editorial note
+## About this record
 
-A self-published record, not a refereed journal. Each release of this repository is an issue with its own version DOI under the concept DOI above. Notes and reports say how AI was used and whether anything was refereed. Corrections are issued as new entries, never by editing an old one. How entries are made: [PUBLISHING.md](PUBLISHING.md).
+A self-published record; nothing in it is refereed unless an entry says so. Each release of this repository has its own version DOI under the concept DOI above. Notes and reports say how AI was used and whether anything was refereed. Corrections are issued as new entries, never by editing an old one. How entries are made: [PUBLISHING.md](PUBLISHING.md).
 
 *CC BY 4.0*

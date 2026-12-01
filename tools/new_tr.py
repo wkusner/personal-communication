@@ -33,7 +33,7 @@ meta = {
     "upload_type": "publication",
     "publication_type": "report",
     "description": f"Technical report {tid} in personal communication. Statement and sketch; "
-                   "the full argument is sealed (SHA-256 in the journal ledger).",
+                   "the full argument is sealed (SHA-256 in the ledger of personal communication).",
     "creators": [{"name": "Kusner, Wöden", "affiliation": "Lawrence University",
                   "orcid": "0000-0003-4973-6580"}],
     "license": "cc-by-4.0",

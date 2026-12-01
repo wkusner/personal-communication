@@ -27,10 +27,10 @@ The year is the year the entry is made. IDs are never reused.
 
 ## Citing
 
-- Credits, notes and reports cite the journal's concept DOI, [10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109), with the entry's ID. Each GitHub release is an issue and gets its own version DOI; tag releases `v1.N.0`.
+- Credits, notes and reports cite the record's concept DOI, [10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109), with the entry's ID. Each GitHub release gets its own version DOI; tag releases `v1.N.0`.
 - A sealed note: `S-YYYY-N, sealed YYYY-MM-DD, SHA-256 <64 hex digits>`, with the hash exactly as in the ledger.
 - A note or report may also be deposited elsewhere (for example on Hexagon, hexagonmath.org); its entry here then links the deposit.
-- A report may get a Zenodo record of its own (deposited by hand, so the DOI can be reserved and printed on the PDF), `isPartOf` the journal. (Claude, proposal; not yet used.)
+- A report may get a Zenodo record of its own (deposited by hand, so the DOI can be reserved and printed on the PDF), `isPartOf` this record. (Claude, proposal; not yet used.)
 
 ## Hashes and timestamps of notes and reports
 
