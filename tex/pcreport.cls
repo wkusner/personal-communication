@@ -137,9 +137,9 @@
 \renewcommand\keywords[1]{\gdef\@keywords{#1}}
 
 %% ---------------------------------------------------------------- the signature
-\AtEndDocument{\par\vspace{1.6\baselineskip}%
-  {\raggedleft\normalsize\signaturename\\
-   {\small\signatureaffil}\par}}
+\AtEndDocument{\par\vspace{1.2\baselineskip}%
+  \noindent\hfill\begin{minipage}[t]{0.6\textwidth}\raggedleft\normalsize\signaturename\\
+   {\small\signatureaffil}\end{minipage}\par}
 
 %% ---------------------------------------------------------------- bibliography
 \renewcommand\bibliofont{\footnotesize}

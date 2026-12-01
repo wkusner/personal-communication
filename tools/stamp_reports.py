@@ -16,7 +16,7 @@ a corrected report is a new version with its own folder (for example TR-2026-1v2
   python3 tools/stamp_reports.py --upgrade  also run `ots upgrade` on every proof (after a few hours)
   python3 tools/stamp_reports.py --check    verify every SHA256SUMS and report each proof; change nothing
 
-Run it on marple in Terminal, where `ots` is installed:
+Run it in a Terminal where `ots` is installed:
   cd ~/Documents/GitHub/personal-communication && python3 tools/stamp_reports.py
 
 Verifying an entry by hand:
@@ -99,7 +99,7 @@ def main():
         rec["proof"] = proof_state(proof)
         print(f"{d.name}: {rec['sha256sums']}  {rec['proof']}")
     if not ots and not a.check:
-        print("ots is not installed here: entries stay pending; run this again on marple (pip install opentimestamps-client).")
+        print("ots is not installed here: entries stay pending; run this again where ots is installed (pip install opentimestamps-client).")
     if not a.check:
         STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
         rows = ["# Hashes of the published notes and technical reports", "",

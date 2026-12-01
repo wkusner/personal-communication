@@ -35,7 +35,7 @@ The year is the year the entry is made. IDs are never reused.
 ## Hashes and timestamps of notes and reports
 
 Every note and report is hashed and timestamped when it goes up, so its text is fixed and dated independently of
-GitHub and Zenodo. In marple's Terminal:
+GitHub and Zenodo. In a Terminal on the author's machine:
 
 ```
 cd ~/Documents/GitHub/personal-communication && python3 tools/stamp_reports.py
