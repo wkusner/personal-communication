@@ -91,7 +91,7 @@
     \ifx\pc@id\@empty\else\pc@kind\ \pc@id\\\fi
     \ifx\pc@area\@empty\else\pc@area\\\fi
     \pc@date\\
-    \href{https://doi.org/\pc@doi}{doi:\pc@doi}%
+    concept \href{https://doi.org/\pc@doi}{doi:\pc@doi}%
   \end{minipage}\par
   \vspace{2.2\baselineskip}%
   % a modest title
