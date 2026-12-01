@@ -1,0 +1,163 @@
+% personal communication: technical report TR-2026-2.
+% Public version: statements, context, sketches and data. The full arguments are in two manuscripts in preparation;
+% their texts are sealed in under-seal and only hashes appear in the journal ledger.
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amssymb,amsthm,mathtools,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+% ---- Report metadata ----
+\newcommand{\trid}{TR-2026-2}
+\newcommand{\trtitle}{Minimal spherical cap discrepancy of $N$ points for $N\le 12$: results, sketches and data}
+\newcommand{\trarea}{Discrepancy}
+\newcommand{\trdate}{30 November 2026}
+\newcommand{\trdoi}{10.5281/zenodo.24173109}   % journal concept DOI; replace by the report's own DOI if one is reserved
+\newcommand{\trseal}{S-2026-8}
+\newcommand{\trsealhash}{to be sealed}
+% -------------------------
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem*{sketch}{Sketch}
+\newcommand{\Sph}{\mathbb{S}^2}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\DeclareMathOperator{\adj}{adj}
+
+\title[Minimal spherical cap discrepancy for $N\le12$]{\trtitle}
+\author{W\"oden Kusner}
+\address{Lawrence University, Appleton, Wisconsin}
+\email{wkusner@gmail.com}
+\date{\trdate}
+
+\begin{document}
+\noindent\begin{minipage}{\textwidth}\small
+\emph{personal communication} \hfill Technical report \trid\\
+\trarea \hfill \href{https://doi.org/\trdoi}{doi:\trdoi}\\[-0.5ex]
+\rule{\textwidth}{0.4pt}
+\end{minipage}
+\vspace{1ex}
+
+\begin{abstract}
+For $N$ points on the unit sphere, the spherical cap discrepancy $D$ is the largest deviation, over all closed caps, of the fraction of the points in a cap from its normalized area. This report states what is known about the minimum $D_N$ for $N\le12$: the exact values and all optimal configurations for $N\le4$ (proved by hand), the exact values for $N=5,6$ as roots of explicit irreducible polynomials of degree $12$, with uniqueness of the optimal configurations (a computer-assisted proof in interval arithmetic, cross-verified by two independent implementations), and the best configurations found for $7\le N\le12$. It also states the two principles behind these results, capture and balance, with the Lipschitz bound, a sharpness criterion and the algebraicity of $D_N$, and gives the data. Proofs are sketched; the full arguments are in two manuscripts in preparation, whose texts are sealed.
+\end{abstract}
+
+\maketitle
+
+\section{Definitions}
+A \emph{cap} is $C(w,t)=\{y\in\Sph:\ip yw\ge t\}$ with $w\in\Sph$ and $-1\le t\le1$; $\sigma$ is the surface measure normalized so that $\sigma(\Sph)=1$, and $\sigma(C(w,t))=\frac{1-t}2$ (Archimedes). For $X=(x_1,\dots,x_N)\in(\Sph)^N$,
+\[
+D(X)=\sup_{C}\Bigl|\frac{\#(X\cap C)}N-\sigma(C)\Bigr|,\qquad D_N=\min_{X\in(\Sph)^N}D(X).
+\]
+The minimum exists (Heitsch and Henrion \cite{HeitschHenrion2025}; also Proposition~\ref{prop:principles}(ii) below). Status words follow the journal: \emph{proved} (by hand), \emph{proved, computer-assisted} (every computational step in interval or ball arithmetic), \emph{cross-verified} (a second, independently written implementation with a different arithmetic library agrees), \emph{numerical} (floating point; no error bound).
+
+\section{Statements}
+
+\begin{proposition}[Principles; proved]\label{prop:principles}
+Let $X$ consist of $N\ge2$ distinct points.
+\begin{enumerate}
+\item \emph{Over-crowding.} $D(X)=\sup_C f_C(X)$ over closed caps, where $f_C(X)=\frac{\#(X\cap C)}N-\sigma(C)$.
+\item \emph{Lipschitz bound.} If $d(x_i,y_i)\le\varepsilon$ for all $i$ (angular distance), then $|D(X)-D(Y)|\le\varepsilon/2$. This is the global form of a bound conjectured by Heitsch and Henrion \cite{HeitschHenrion2025}.
+\item \emph{Capture.} $D(X)=\max\bigl\{\frac1N,\max_{C\in\mathcal C(X)}f_C(X)\bigr\}$, where $\mathcal C(X)$ consists of the smallest cap through each pair of points and the two caps bounded by the circle through each triple. So $D$ is computable with $O(N^4)$ operations.
+\item \emph{Balance.} If $X$ is a local minimizer with $D(X)>\frac1N$ and no worst cap is a hemisphere through an antipodal pair of $X$, then there are weights $\lambda_C\ge0$, not all zero, on the worst caps with
+\[
+\sum_{C\ni x_l\ \text{defining}}\lambda_C\,\beta_{C,l}\,\Pi_l w_C=0\qquad(l=1,\dots,N),
+\]
+where $w_C$ is the pole of $C$, $\Pi_l$ is the projection to the tangent plane at $x_l$, and $\beta_{C,l}$ are the barycentric coordinates of the center $t_Cw_C$ of the boundary circle of $C$ with respect to its defining points.
+\item \emph{Sharp minima.} If moreover the weights can be taken positive, no point lies on the boundary of a worst cap other than its defining points, and the active gradients span the $(2N-3)$-dimensional space of configurations modulo rotation, then $X$ is a strict local minimizer: $D(Y)\ge D(X)+\kappa\,\mathrm{dist}(Y,\mathrm{SO}(3)X)$ near $X$ for some $\kappa>0$. A sharp minimizer has at least $2N-2$ worst caps.
+\item \emph{Algebraicity.} $D$ is semialgebraic; $D_N$ is an algebraic number, the set of optimal configurations is semialgebraic with finitely many components, and $D$ has finitely many Clarke critical values, each algebraic.
+\end{enumerate}
+\end{proposition}
+
+\begin{theorem}[$N\le4$; proved]\label{thm:small}
+$D_1=1$, $D_2=D_3=\frac12$ and $D_4=\frac38$. The optimal configurations are: any point ($N=1$); the antipodal pairs ($N=2$); the triples on a great circle whose three gaps are all at least $2\arccos\frac23\approx96.4^\circ$ ($N=3$); and ($N=4$) the isosceles tetrahedra
+\[
+(p,q,r),\ (p,-q,-r),\ (-p,q,-r),\ (-p,-q,r),\qquad p,q,r>0,\ p^2+q^2+r^2=1,
+\]
+with $\frac1{p^2}+\frac1{q^2}+\frac1{r^2}=16$ and $\max(p,q,r)\le\frac34$, a one-parameter family whose faces all lie at distance $\frac14$ from the center. In particular the regular tetrahedron, with $D=\frac5{12}$, is not optimal.
+\end{theorem}
+
+\begin{theorem}[$N=5,6$; proved, computer-assisted, cross-verified]\label{thm:fivesix}
+$D_5=u_5/5$ and $D_6=u_6/6$, where $u_5\in[1.616628254990254,\,1.616628254990268]$ is a root of
+\begin{multline*}
+P_5(u)=64u^{12}-640u^{11}-352u^{10}+15344u^{9}-23004u^{8}-23384u^{7}-120504u^{6}\\
+{}+243968u^{5}+562963u^{4}-698538u^{3}-670529u^{2}+545392u+173504
+\end{multline*}
+and $u_6\in[1.672072891057447,\,1.672072891057457]$ is a root of
+\begin{multline*}
+P_6(u)=25u^{12}-496u^{11}+3524u^{10}-9120u^{9}-5298u^{8}+69920u^{7}-102348u^{6}\\
+{}-58272u^{5}+278817u^{4}-207344u^{3}-29312u^{2}+43520u+25600,
+\end{multline*}
+both irreducible over $\mathbb Q$. So $D_5=0.32332565099805260256\ldots$ and $D_6=0.27867881517624233405\ldots$. The optimal configurations are unique up to rotation, reflection and relabeling: for $N=5$ a configuration with two perpendicular mirror planes and $8=2N-2$ worst caps; for $N=6$ a twisted triangular antiprism with dihedral rotation group of order $6$, its triangles in the planes $z=\pm2D_6$, with $11$ worst caps. The Gram matrices of both minimizers have all entries in $\mathbb Q(D_N)$, and are known exactly.
+\end{theorem}
+
+\section{Context}
+The spherical cap discrepancy is the spherical analogue of the discrepancy of sequences in the unit interval, in the theory of uniform distribution that begins with Weyl \cite{Weyl1916} (see \cite{KuipersNiederreiter1974}); for points on spheres it goes back to W.~M. Schmidt \cite{Schmidt1969a,Schmidt1969b,Schmidt1977}, and Beck determined its order of magnitude, $N^{-3/4}$ up to logarithmic factors \cite{Beck1984a,Beck1984b,BeckChen1987}. Its $L^2$ version is tied to sums of distances by Stolarsky's invariance principle \cite{Stolarsky1973,BrauchartDick2013}. For the exact minimum at small $N$ less was known: Heitsch and Henrion gave an enumerative formula for $D$ \cite{HeitschHenrion2021} and proved existence of minimizers and local Lipschitz continuity around generic point sets \cite{HeitschHenrion2025}; practical algorithms are in \cite{BKL2020}; constructions with small discrepancy for large $N$ are in \cite{ABD2012}. Our capture algorithm goes back to a matrix-based prototype written with L.~Theran in 2014 \cite{KusnerTheran2014} and a C implementation by A.~Walker in 2015 \cite{KusnerWalker2015}; the first numerical results were presented in 2015 and 2016 \cite{Kusner2015ICERM,Kusner2016MCQMC}. The algebraicity statement rests on Tarski--Seidenberg \cite{Tarski1951,Seidenberg1954,BCR1998} and, for critical values, on the nonsmooth Sard theorem of Bolte, Daniilidis, Lewis and Shiota \cite[Cor.~9]{BDLS2007}; critical points are meant in the sense of Clarke \cite{Clarke1983}.
+
+\section{Indication of proofs}
+
+\begin{sketch}[Proposition~\ref{prop:principles}]
+(i) For a cap $C$ and the closure $C'$ of its complement, $f_C+f_{C'}=k/N$ with $k$ the number of points on the common circle, so under-crowding of $C$ is bounded by over-crowding of $C'$. (ii) Enlarging a cap by $\varepsilon$ in angular radius keeps every moved point inside and adds area at most $\varepsilon/2$. (iii) Shrink a cap concentrically until a point reaches the rim, then keep that point on the rim and shrink until a second point reaches it, then move the pole along the bisector toward the pair; the area never increases and no point leaves before the motion stops. (iv) Near $X$, freeze the counts of the captured caps; the frozen functions are smooth, a moved defining point $x_l$ changes the level $t$ of the cap by $\beta_l\ip{w}{\delta}$, and Gordan's alternative gives the weights. (v) Positive spanning of the active gradients plus Taylor's theorem. (vi) Capture writes $D$ as a finite maximum of algebraic functions; Lipschitz continuity and compactness give the minimum.
+\end{sketch}
+
+\begin{sketch}[Theorem~\ref{thm:small}]
+For $N\le3$ the pairing identity of (i) and capture give the lower bound and the extremal configurations directly. For $N=4$, pairing each face cap with its complement gives $D\ge\frac38$; equality forces all four face planes to lie at distance $\frac14$ from the center with the center inside, and a tetrahedron inscribed in a sphere whose face planes are equidistant from the circumcenter is isosceles (a classical characterization; see \cite{AltshillerCourt1964} and \cite[Thm.~2.1]{EHM2005}). In box coordinates the face condition is $\frac1{p^2}+\frac1{q^2}+\frac1{r^2}=16$, and the remaining (pair) caps have $f=p/2,q/2,r/2$, which gives $\max(p,q,r)\le\frac34$.
+\end{sketch}
+
+\begin{sketch}[Theorem~\ref{thm:fivesix}]
+Configurations modulo symmetry are parametrized by a box of dimension $2N-3$ (seven for $N=5$, nine for $N=6$). A cell-by-cell bound, valid for any axis and proved with the five correctly rounded IEEE operations only, shows $D\ge T$, with $T$ just above the candidate value, on all cells away from the minimizer. Near it, frozen counts and the balance weights give a first-order bound computed in ball arithmetic \cite{Johansson2017} (the weights come from a floating-point linear program and need not be trusted). At the minimizer, a Krawczyk test \cite{Krawczyk1969,Rump2010} on the square system of the $2N-2$ area equations proves a unique zero, and an orthant-by-orthant positive-spanning test proves that it is the unique minimizer in a box of radius $3\cdot10^{-4}$ ($N=5$) or $10^{-4}$ ($N=6$). A second Krawczyk test in the symmetric coordinates shows that the minimizer is exactly symmetric and that $ND^*$ is a root of $P_N$; exact arithmetic in $\mathbb Q(D^*)$ proves the Gram matrix. Every step was cross-verified: the global stages were rewritten in a second pipeline (Arb and mpmath, about $1150$ lines of different code), which leaves no cell for $N=5$ ($3{,}900{,}592$ cells) or $N=6$ ($52{,}698{,}474$ cells); the eliminations were checked by Gr\"obner bases \cite{msolve2021} and integer relation detection \cite{LLL1982}. The design follows earlier computer-assisted solutions of small problems on the sphere \cite{Schwartz2013}, with the clustering problem of branch and bound \cite{WechsungSchaberBarton2014} removed by the first-order bound.
+\end{sketch}
+
+\section{Data}
+\begin{table}[ht]
+\centering\footnotesize
+\begin{tabular}{@{}c l p{6.0cm} l@{}}
+\toprule
+$N$ & $D_N$ or best known & configurations & status\\
+\midrule
+1 & $1$ & any point & proved\\
+2 & $1/2$ & antipodal pairs & proved\\
+3 & $1/2$ & great-circle triples, gaps $\ge2\arccos\frac23$ & proved\\
+4 & $3/8$ & isosceles tetrahedra, a curve (Thm.~\ref{thm:small}) & proved\\
+5 & $0.3233256509\ldots$ & two mirror planes; degree $12$ & proved, computer-assisted\\
+6 & $0.2786788151\ldots$ & twisted antiprism, $D_3$; degree $12$ & proved, computer-assisted\\
+7 & $0.2608588072\ldots$ & one $2$-fold axis; $12$ worst caps & strict local minimum (interval)\\
+8 & $0.2307991461\ldots$ & one symmetry of order $2$; $16$ worst caps & numerical, sharp\\
+9 & $0.2168903107\ldots$ & no symmetry; $15$ worst caps; strict, not sharp & numerical\\
+10 & $0.1969334884\ldots$ & one $2$-fold symmetry; $20$ worst caps & numerical, sharp\\
+11 & $0.1886187003\ldots$ & no symmetry; $20$ worst caps & numerical, sharp\\
+12 & $0.1755007602\ldots$ & one $2$-fold symmetry; $22$ worst caps & numerical, sharp\\
+\bottomrule
+\end{tabular}
+\caption{Minimal spherical cap discrepancy for $N\le12$. For $N\ge7$ the values are the best found by search (for $N=7,8$ computed to $4000$ digits at the numerical solution); no optimality is claimed.}\label{tab:data}
+\end{table}
+
+\begin{itemize}
+\item \emph{$N=5$.} The search also finds a curve of balanced configurations on which $D$ is constant, $D=0.3234105480\ldots$, with $10D$ a root of $u^4-8u^3-128u^2+376u+284$: a valley $8.5\cdot10^{-5}$ above $D_5$ (numerical).
+\item \emph{$N=6$.} A second sharp local minimum at $D=0.29509\ldots$ (numerical). The regular octahedron has $D=\frac13$.
+\item \emph{$N=7$.} An exact elimination of the symmetry-reduced area equations (msolve \cite{msolve2021}; one run) has a rational parametrization of degree $1440$; if the numerical configuration is among its solutions, as its residual indicates, $D_7$ is algebraic of degree at most $1440$. Integer relation searches at $4000$ digits found no polynomial of degree at most $160$ for $N=7,8$.
+\item \emph{$N=9$.} The best configuration found has a unique positive weight vector, but its active gradients span only $14$ of the $15$ dimensions; the Lagrangian is positive on the kernel. So it is a strict local minimizer with quadratic growth in one direction (prestress stable, not infinitesimally rigid \cite{ConnellyWhiteley1996}), not a sharp one.
+\item \emph{Larger $N$.} Best configurations found for $N\le27$, with their worst caps, weights and verification levels, are on the Atlas \cite{Atlas}; the code, polynomial systems and certificates of every verified step are public \cite{capdisc}.
+\end{itemize}
+
+\section{Questions}
+Are the configurations for $N=7,8$ optimal? Are optimal configurations always sharp minima (the best one known for $N=9$ is not)? Why does the five-point valley exist? What determines the degree of $D_N$? For which $N$ is the optimum attained by balanced complementary pairs, as for $N=4$, with value $k/(2N)$? On $\mathbb S^d$, the pairing argument gives $D\ge\frac{d+1}{2(d+2)}$ for $d+2$ points; an explicit symmetric configuration attains it for $2\le d\le6$ and fails for $d=7,8$ (numerical). Is the bound attained for every $d$?
+
+\section*{What this report withholds}
+The full arguments, with figures, the complete bookkeeping of the computer-assisted proof and the proofs of the principles, are in two manuscripts in preparation. The proof of Theorem~\ref{thm:fivesix} is sealed as \trseal{} in the ledger of \emph{personal communication} \cite{PC} (\trsealhash), dated by an OpenTimestamps proof; when it is released, unchanged, anyone can check it against the hash. The software and certificates are public \cite{capdisc}.
+
+\section*{Use of AI}
+The search and verification code, the organization of the computations, the literature search and the drafting of this report were done with the AI system Claude (Anthropic) at the author's direction. The computer-assisted results rest on interval-arithmetic certificates that anyone can check by rerunning the published code. Every reference was checked against its source. Unrefereed.
+
+\section*{Acknowledgments}
+L.~Theran wrote the first matrix-based implementation of the capture algorithm with the author in November 2014; A.~Walker wrote the 2015 C implementation; J.~Brauchart and P.~Grabner introduced the author to the problem. Supported in part by the Austrian Science Fund FWF, project F5503 (SFB ``Quasi-Monte Carlo Methods: Theory and Applications''), by NSF grant 1104102, and by residencies at ICERM (spring 2015 and spring 2018 semester programs).
+
+\section*{Status}
+Statements with sketches and data; not refereed. Corrections will be issued as a new report, not by editing this one. Cite as: W.~Kusner, \emph{\trtitle}, technical report \trid{} in \emph{personal communication}, Zenodo (2026), \href{https://doi.org/\trdoi}{doi:\trdoi}.
+
+\bibliographystyle{amsplain}
+\bibliography{TR-2026-2}
+\end{document}
