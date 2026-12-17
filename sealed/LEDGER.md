@@ -20,3 +20,4 @@ SHA-256 hashes of private, dated notes: ideas communicated to others, and the fu
 | S-2026-12 | 2026-11-30 | `6917f54b36ff46070075dc911be439964872fbd3a8f1c0e368925c1422927d5e` | [S-2026-12.sha256.ots](S-2026-12.sha256.ots) |
 | S-2026-13 | 2026-11-30 | `858bd44b317c4da3f596b4d4a359a6bb1684448db4e70dc185a25b79d8725e06` | [S-2026-13.sha256.ots](S-2026-13.sha256.ots) |
 | S-2026-14 | 2026-11-30 | `9f3dcfc812ed8136ad8e43c0772216e416604bba47cc815fa70990b13e64ef40` | [S-2026-14.sha256.ots](S-2026-14.sha256.ots) |
+| S-2026-15 | 2026-12-16 | `74d1750f02020df3f023176d6b98e4fb00cc425fb4fe7ed3c0bfcf0c7757b00b` | [S-2026-15.sha256.ots](S-2026-15.sha256.ots) |
