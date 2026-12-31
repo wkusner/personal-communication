@@ -1,0 +1,34 @@
+{
+  "title": "An explicit immersion of RP^6 in R^7 (TR-2026-4)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Technical report TR-2026-4 in personal communication. An explicit immersion of real projective 6-space in R^7, induced by a smooth even map F_1 from S^6 to R^7 built from a quartic polynomial map Q, a polynomial field w and a single corrugation of frequency N in the height direction of S^6. For every N at least 512 the map is an immersion; the proof is computer assisted. Coefficient tables, programs and logs are included.",
+  "creators": [
+    {
+      "name": "Kusner, Wöden",
+      "affiliation": "Lawrence University",
+      "orcid": "0000-0003-4973-6580"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "immersions",
+    "real projective space",
+    "corrugation",
+    "convex integration",
+    "computer-assisted proof",
+    "Immersions of projective spaces"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24173109",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25844601",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -95,6 +95,20 @@ Every note and report is hashed (`SHA256SUMS` in its folder) and timestamped wit
 
 ---
 
+### TR-2026-4
+
+**An explicit immersion of RP^6 in R^7.** 31 December 2026, 19 pp. [PDF](reports/TR-2026-4/TR-2026-4.pdf) · [TeX](reports/TR-2026-4/TR-2026-4.tex) · [BibTeX](reports/TR-2026-4/TR-2026-4.bib)
+
+**Abstract.** We give an explicit immersion of the real projective space RP^6 in R^7. It is induced by a smooth map F_1 from S^6 to R^7 with F_1(−p) = F_1(p), built from a quartic polynomial map Q from R^6 to R^7, a polynomial field w, and a single corrugation of frequency N along the height of S^6; the coefficients of Q and w are tabulated. For every N ≥ 512 the map F_1 is an immersion. The proof is computer assisted. We close with remarks on symmetry, on vertex bounds for simplicial immersions, and on eversions of S^6.
+
+**Data.** Coefficient files, parameters, test values and programs are in [reports/TR-2026-4](reports/TR-2026-4/); the certificates of the proof are archived at [doi:10.5281/zenodo.25844601](https://doi.org/10.5281/zenodo.25844601).
+
+**Cite as.** W. Kusner, *An explicit immersion of RP^6 in R^7*, technical report TR-2026-4 in *personal communication*, Zenodo (2026), [doi:10.5281/zenodo.24173109](https://doi.org/10.5281/zenodo.24173109)
+
+**Use of AI.** The map was found by numerical search, and the proof was planned, programmed and cross-checked, with the AI system Claude (Anthropic) at the author's direction; the text was drafted with the same tools. The computer part is in rigorous arithmetic, and its three box certificates were each checked by a second, independent program. Unrefereed.
+
+---
+
 ## III. Sealed
 
 [`sealed/LEDGER.md`](sealed/LEDGER.md) lists SHA-256 hashes of private, dated notes, each with an OpenTimestamps proof. A sealed note is cited by its hash. It is revealed unchanged if and when its idea appears in print, and anyone can then check it: `shasum -a 256 S-YYYY-N.md` must match the ledger, and `ots verify S-YYYY-N.sha256.ots` confirms the date.

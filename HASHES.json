@@ -17,7 +17,7 @@
   "hashed": "2026-12-01",
   "pdf": "TR-2026-1-fb-catalogue.pdf",
   "pdf_sha256": "a0438b71857cd42eec73d99f35f801264f523ccfde68d3b53f1e88b27b327ae0",
-  "proof": "stamped; calendar promise, awaiting upgrade",
+  "proof": "Bitcoin attestation",
   "sha256sums": "5e61ac4a3522462a5d84d40d081b8f501688b5919d1cd5620a7b421ab6b56179"
  },
  "TR-2026-2": {
@@ -33,5 +33,12 @@
   "pdf_sha256": "a0e93c2f58903738830cbd5944293aef41e9cd8e14c96f7cde2c6b169ceb0836",
   "proof": "Bitcoin attestation",
   "sha256sums": "1c402af6b59265f9f33670ad18e8ccb7b36ae225a945e96ba8122eb6923c0d49"
+ },
+ "TR-2026-4": {
+  "hashed": "2026-12-31",
+  "pdf": "TR-2026-4.pdf",
+  "pdf_sha256": "ec63d73a6dca0e3fed1dce921b3d608a2731c4b325387f47ddd74a4007d0bd87",
+  "proof": "stamped; calendar promise, awaiting upgrade",
+  "sha256sums": "7c744ad054dc6819e136abe386f871da3a83593ad33c7260a4acdf1303fbc3dd"
  }
 }

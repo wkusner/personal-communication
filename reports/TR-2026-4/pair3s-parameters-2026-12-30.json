@@ -1,0 +1,57 @@
+{
+ "name": "pair3s: pair3 with the C-infinity step (smooth-candidate-2026-12-30); F1 of ripple-6d-spec-2026-12-30 with the zones of ripple-run-go-2026-12-30",
+ "coefficients": {
+  "Q": {
+   "path": "handoff/results/pencil/pplus/pair3-Q-2026-12-30.csv",
+   "sha256": "82c9afca6a5af7280163d56ba89ac02d65fa8ff1688a30bb71fca233d555d213",
+   "convention": "plain monomial coefficients, no multinomial factor; value = sum over rows of coefficient * theta^e"
+  },
+  "w": {
+   "path": "handoff/results/pencil/pplus/pair3-w-2026-12-30.csv",
+   "sha256": "2325f5252c00498f243ee5a3648ee1c1b59f3be7727e0653e2743bec7d25daf8",
+   "convention": "plain monomial coefficients, no multinomial factor; value = sum over rows of coefficient * theta^e * factor_in_alpha"
+  }
+ },
+ "coordinates": "theta = (z1,z2,y0,y1,y2,y3), |theta| = 1. R^7: iota(theta) = (z1, z2, 0, y0, y1, y2, y3); e7 = third coordinate vector (0,0,1,0,0,0,0). p = r iota(theta) + tau e7, r = sqrt(1 - tau^2).",
+ "delta": 0.8,
+ "step": "S(u) = 1/(1 + exp((1 - 2u)/(u(1 - u)))) for 0 < u < 1, S = 0 for u <= 0, S = 1 for u >= 1. This replaces the quintic of pair3 in alpha, chi and lambda; nothing else differs from pair3.",
+ "alpha": "pi * S((tau + delta)/(2 delta))",
+ "F": "cos(alpha) p + sin(alpha) r Q(theta)",
+ "leaf_plane": "span of Pi T_i, Pi = cos(alpha) iota + sin(alpha) dQ(theta), T_i a basis of theta-perp; nu = its orthogonal complement",
+ "v": "P_nu dF/dtau at fixed theta",
+ "J": "+90 degrees in nu: for unit e in nu, det[Pi T_1, ..., Pi T_5, e, J e] > 0 whenever det[theta, T_1, ..., T_5] > 0 in the order (z1,z2,y0,y1,y2,y3)",
+ "frame_turn_degrees": 55.8,
+ "e0": "cos(phi) g + sin(phi) J g, g = P_nu w / |P_nu w|, phi = frame_turn_degrees",
+ "zones_in_abs_tau": {
+  "full": [
+   0,
+   0.688
+  ],
+  "turning": [
+   0.688,
+   0.768
+  ],
+  "cutoff": [
+   0.768,
+   0.88
+  ]
+ },
+ "e1": "normalise((1 - chi) e0 + chi v/|v|), chi = S((|tau| - 0.688)/0.08)",
+ "e2": "J e1",
+ "rho0": 0.66,
+ "rho": "lambda * 2 * sqrt(|v|^2 + rho0^2), lambda = 1 - S((|tau| - 0.768)/0.112)",
+ "beta_star": 2.404825557695773,
+ "s": "N tau",
+ "Kc": "sum_{k>=1} 2 (-1)^k J_{2k}(beta) sin(4 pi k s)/(4 pi k)",
+ "Ks": "sum_{k>=0} 2 (-1)^k J_{2k+1}(beta) sin(2 pi (2k+1) s)/(2 pi (2k+1))",
+ "F1": "F + (rho/N) (Kc e1 + Ks e2)",
+ "N_run": [
+  140,
+  280,
+  560,
+  1120
+ ],
+ "N_suggested_for_the_check": 560,
+ "test_values": "pair3s-test-values-N560-2026-12-30.json",
+ "status": "floating-point search only; not a proof"
+}
